@@ -32,4 +32,10 @@ return {
       disable_float_background = true,
     },
   },
+  {
+    "nyoom-engineering/oxocarbon.nvim",
+  },
+  {
+    "alligator/accent.vim", 
+  }
 }

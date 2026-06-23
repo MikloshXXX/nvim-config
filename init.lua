@@ -75,3 +75,5 @@ vim.api.nvim_create_autocmd("ColorScheme", {
     pattern = "*",
     callback = make_transparent,
 })
+
+vim.cmd("colorscheme oxocarbon")
